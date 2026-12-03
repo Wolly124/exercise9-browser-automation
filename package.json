@@ -1,0 +1,1 @@
+{"name":"exercise9-browser-automation","version":"1.0.0","description":"BDES 4702 Exercise 9: Browser automation with GitHub and Playwright","scripts":{"test":"npx playwright test"},"author":"Warda Baazi Omar","license":"ISC","dependencies":{"@playwright/test":"^1.63.0"}}
